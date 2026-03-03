@@ -40,3 +40,14 @@
 * **SQL Database Management**: Worked with **SQL** queries and database structures to manage product inventories, user credentials, and order history.
 * **API Development**: Contributed to building RESTful APIs to bridge the gap between the SQL database and the AngularJS frontend.
 * **ERP Data Sync**: Ensured
+
+---
+
+## 👤 Contact Information
+* **Name**: Marwa Mahmoud Mohamed
+* **📧 Email**: [marwa.sw.eng@outlook.com](mailto:marwa.sw.eng@outlook.com)
+* **🔗 LinkedIn**: [marwa-mahmoud-123](https://www.linkedin.com/in/marwa-mahmoud123)
+* **💻 Portfolio**: [marwa-mahmoud-sw-eng.vercel.app](https://marwa-mahmoud-sw-eng.vercel.app/)
+
+---
+*Disclaimer: This repository is a technical case study. All branding, source code, and intellectual property belong to Alsamah / Triosuite.*
